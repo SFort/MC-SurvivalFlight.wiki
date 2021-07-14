@@ -1,11 +1,11 @@
 # Intoduction
 This mod uses scripting on top of a standard config system to allow for insane levels of customazation  
-While the normal config file is not extencive it should still be tooked it as it contains important features
+While the normal config file is not extensive it should still be looked at, as it contains important features
  
 normal configs: `config/SurvivalFlight.conf`  
 scripting file: `config/SurvivalFlightScript.conf`
 
-Note that any spacing used in the script is removed when loading so feel free to spam spaceee or not
+Note that any spacing used in the script is removed when loading so feel free to spam space or not
 ### Available operations:
 
 | Syntax | Operation |
