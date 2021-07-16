@@ -77,7 +77,7 @@ hand:minecraft:feather
         chest:      elytra;
         chest:      minecraft:  netherite_chestplate
     );
-    legs:           !minecraft:  empty;
+    !legs:          minecraft:  empty;
     boots:          minecraft:  empty;
     effect:         strength;
     advancement:    end/root;
