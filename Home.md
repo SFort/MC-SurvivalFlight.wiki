@@ -75,10 +75,10 @@ hand:minecraft:feather
     (helm:minecraft:creeper_head;helm:minecraft:dragon_head);
     (
         chest:      elytra;
-        chest:      minecraft:  netherite_chestplate
+        chest:      minecraft:netherite_chestplate
     );
-    !legs:          minecraft:  empty;
-    boots:          minecraft:  empty;
+    !legs:          empty;
+    boots:          empty;
     effect:         strength;
     advancement:    end/root;
     beacon
