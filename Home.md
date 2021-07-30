@@ -21,6 +21,7 @@ Note that any spacing used in the script is removed when loading so feel free to
 | Key | Description | Value |
 | ----------- | ----------- | :---------: |
 | level               | Minimum required player level |        int |
+| age                 | Minimum ticks the player must have existed | int |
 | hand                | Require item in main hand         |    ItemID |
 | offhand             | Require item in off hand           |   ItemID |
 | helm                | Require item as helmet |  ItemID |
@@ -32,6 +33,9 @@ Note that any spacing used in the script is removed when loading so feel free to
 | food                | Minimum required food                 |float |
 | health              | Minimum required heath                |float |
 | height              | Minimum required player y height |     float |
+| attack              | Minimum ticked passed since player attacked                 |  float |
+| attacked            | Minimum ticks passed since player was attacked      |          float |
+| respawn_distance    | Require player to be nearby their respawn (usually a bed)    | double|
 | full_hp             | Require full health ||
 | sprinting           | Require Sprinting ||
 | blocking            | Require Blocking ||
@@ -40,6 +44,19 @@ Note that any spacing used in the script is removed when loading so feel free to
 | using              | Require using items ||
 | wet             | Require being wet ||
 | beacon | Require active beacon nerby ||
+| dim_natural         | Require natural dimension||
+| dim_ultrawarn       | Require ultra warm dimension||
+|dim_piglin_safe     | Require piglin safe dimension||
+| dim_does_bed_work   | Require dimension where beds don't blow||
+| dim_does_anchor_work | Require dimension where respawn anchors work||
+| is_thundering       | Require thunder||
+| is_raining          | Require rain||
+|is_day              | Require daytime||
+| fire_immune         | Require being immune to fire||
+| freezing            | Require to be freezing||
+| glowing             | Require to be glowing||
+| explosion_immune    | Require being immune to explosions||
+| invisible           | Require being invisible||
 
 # Script Examples:
 #### Player has to be on fire:
