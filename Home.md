@@ -29,6 +29,7 @@ Note that any spacing used in the script is removed when loading so feel free to
 | legs                | Require item as leggings  | ItemID |
 | boots               | Require item as boots   |ItemID |
 | advancement         | Require advancement unlocked          |AdvancementID |
+| dimension           | Require being in dimension: overworld, the_nether, the_end | DimensionID |
 | effect              | Require potion effect                 |EffectID |
 | food                | Minimum required food                 |float |
 | health              | Minimum required heath                |float |
