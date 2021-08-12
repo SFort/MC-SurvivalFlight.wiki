@@ -31,11 +31,16 @@ Note that any spacing used in the script is removed when loading so feel free to
 | advancement         | Require advancement unlocked          |AdvancementID |
 | dimension           | Require being in dimension: overworld, the_nether, the_end | DimensionID |
 | effect              | Require potion effect                 |EffectID |
+| biome               | Require player in biome    | BiomeID |
+| precipitation       | Require player in biome with either: rain, snow, none (snow might be buggy) | BiomePrecipitationID |
+| catagory            | Require player in biome catagorized as | BiomeCatagoryID |
 | food                | Minimum required food                 |float |
 | health              | Minimum required heath                |float |
 | height              | Minimum required player y height |     float |
 | attack              | Minimum ticked passed since player attacked                 |  float |
 | attacked            | Minimum ticks passed since player was attacked      |          float |
+| tempeture           | Require player to be in biome warmer then this        | float |
+| local_difficulty    | Minimum required regional/local difficulty | float |
 | respawn_distance    | Require player to be nearby their respawn (usually a bed)    | double|
 | full_hp             | Require full health ||
 | sprinting           | Require Sprinting ||
