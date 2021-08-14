@@ -2,8 +2,11 @@
 This mod uses scripting on top of a standard config system to allow for insane levels of customazation  
 While the normal config file is not extensive it should still be looked at, as it contains important features
  
-normal configs: `config/SurvivalFlight.conf`  
-scripting file: `config/SurvivalFlightScript.conf`
+normal configs: `config/SurvivalFlight/general.conf`  
+scripting files:
+- `config/SurvivalFlight/creative_flight.script`
+- `config/SurvivalFlight/elytra_flight.script`
+- `config/SurvivalFlight/elytra_boost.script`
 
 Note that any spacing used in the script is removed when loading so feel free to spam space or not
 ### Available operations:
@@ -42,6 +45,7 @@ Note that any spacing used in the script is removed when loading so feel free to
 | tempeture           | Require player to be in biome warmer then this        | float |
 | local_difficulty    | Minimum required regional/local difficulty | float |
 | respawn_distance    | Require player to be nearby their respawn (usually a bed)    | double|
+| inhabited | Minimum time players have loaded the chunk in ticks | long |
 | full_hp             | Require full health ||
 | sprinting           | Require Sprinting ||
 | blocking            | Require Blocking ||
@@ -63,6 +67,8 @@ Note that any spacing used in the script is removed when loading so feel free to
 | glowing             | Require to be glowing||
 | explosion_immune    | Require being immune to explosions||
 | invisible           | Require being invisible||
+| true |||
+| false |||
 
 # Script Examples:
 #### Player has to be on fire:
