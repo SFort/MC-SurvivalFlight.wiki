@@ -39,7 +39,7 @@ Note that any spacing used in the script is removed when loading so feel free to
 | catagory            | Require player in biome catagorized as | BiomeCatagoryID |
 | food                | Minimum required food                 |float |
 | health              | Minimum required heath                |float |
-| height              | Minimum required player y height |     float |
+| Y              | Minimum required player y height |     float |
 | attack              | Minimum ticked passed since player attacked                 |  float |
 | attacked            | Minimum ticks passed since player was attacked      |          float |
 | tempeture           | Require player to be in biome warmer then this        | float |
