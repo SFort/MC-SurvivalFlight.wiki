@@ -25,6 +25,13 @@ Note that any spacing used in the script is removed when loading so feel free to
 | ----------- | ----------- | :---------: |
 | level               | Minimum required player level |        int |
 | age                 | Minimum ticks the player must have existed | int |
+| armor | Minimum required armor | int |
+| max_air | Minimum required max air | int |
+| air | Minimum required air | int |
+| stinger_count | Minimum amount of stingers | int |
+| stuck_arrow_count               | Minimum amount of arrows stuck in entity | int |
+| air                        | Minimum required air | int |
+| frozen_ticks                    | Minimum ticks the entity must have been freezing for | int |
 | hand                | Require item in main hand         |    ItemID |
 | offhand             | Require item in off hand           |   ItemID |
 | helm                | Require item as helmet |  ItemID |
@@ -37,14 +44,22 @@ Note that any spacing used in the script is removed when loading so feel free to
 | biome               | Require player in biome    | BiomeID |
 | precipitation       | Require player in biome with either: rain, snow, none (snow might be buggy) | BiomePrecipitationID |
 | catagory            | Require player in biome catagorized as | BiomeCatagoryID |
+| in_block                    | Require being in specified block | BlockID |
 | food                | Minimum required food                 |float |
 | health              | Minimum required heath                |float |
-| Y              | Minimum required player y height |     float |
 | attack              | Minimum ticked passed since player attacked                 |  float |
 | attacked            | Minimum ticks passed since player was attacked      |          float |
 | tempeture           | Require player to be in biome warmer then this        | float |
 | local_difficulty    | Minimum required regional/local difficulty | float |
+| movement_speed                | Require going at this speed | float |
+| sideways_speed                | Require going sideways at this speed | float |
+| forward_speed                 | Require going forward at this speed | float |
+| upward_speed                  | Require going up at this speed | float |
+| max_health                    | Minimum required max heath | float |
 | respawn_distance    | Require player to be nearby their respawn (usually a bed)    | double|
+| x              | Minimum required player y height |     double |
+| y              | Minimum required player y height |     double |
+| z              | Minimum required player y height |     double |
 | inhabited | Minimum time players have loaded the chunk in ticks | long |
 | full_hp             | Require full health ||
 | sprinting           | Require Sprinting ||
@@ -61,14 +76,26 @@ Note that any spacing used in the script is removed when loading so feel free to
 | dim_does_anchor_work | Require dimension where respawn anchors work||
 | is_thundering       | Require thunder||
 | is_raining          | Require rain||
-|is_day              | Require daytime||
+| is_day              | Require daytime||
 | fire_immune         | Require being immune to fire||
 | freezing            | Require to be freezing||
 | glowing             | Require to be glowing||
 | explosion_immune    | Require being immune to explosions||
 | invisible           | Require being invisible||
+| is_touching_water_or_rain           | Require touching water or rain ||
+| is_block_breaking_restricted        | Require player gamemode to prevent breaking blocks ||
+| is_touching_water | Require touching water ||
+| is_survival_like                    | Require player gamemode to be survival or adventure ||
+| full_air | Require having full air || 
+| has_player_rider | Require being a vehicle to a player ||
+| is_inside_wall                      | Requite being inside a solid block ||
+| is_silent                           | Require being silent ||
+| is_submerged_in_water               | Require being submerged in water ||
+| has_no_gravity                      | Require having no gravity ||
+| has_passengers                      | Require being a vehicle ||
 | true |||
 | false |||
+
 
 # Script Examples:
 #### Player has to be on fire:
@@ -112,4 +139,17 @@ hand:minecraft:feather
     advancement:    end/root;
     beacon
 ]
+```
+## New embed examples
+- require sharpness enchantment in hand
+```
+~hand:enchant:sharpness
+```
+- require iron sword with sharpness enchantment in hand
+```
+~hand:[enchant:sharpness; item:iron_sword]
+```
+- require iron sword or sharpness enchantment or dirt in hand
+```
+~hand:(enchant:sharpness; item:iron_sword; item:dirt)
 ```
