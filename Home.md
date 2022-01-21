@@ -10,7 +10,7 @@ scripting files:
 
 Note that any spacing used in the script is removed when loading so feel free to spam space or not
 
-(also the available options are slightly outdated and don't include any embedable options for now using the ui is advised)
+(also the available conditions on the wiki are slightly outdated and don't include any embedable options for now using the ui is advised)
 
 ### Available operations:
 
