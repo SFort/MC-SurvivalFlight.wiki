@@ -9,6 +9,9 @@ scripting files:
 - `config/SurvivalFlight/elytra_boost.script`
 
 Note that any spacing used in the script is removed when loading so feel free to spam space or not
+
+(also the available options are slightly outdated and don't include any embedable options for now using the ui is advised)
+
 ### Available operations:
 
 | Syntax | Operation |
@@ -116,7 +119,7 @@ hand:minecraft:feather
 ```
 #### The player cannot wear armor and can only fly bellow Y 64
 ```
-[[helm:empty;chest:empty;legs:empty;boots:empty]; !height:65]
+[[helm:empty;chest:empty;legs:empty;boots:empty]; !y:65]
 ```
 #### Requires a player do all of the following
 - wear a creeper or dragon head
