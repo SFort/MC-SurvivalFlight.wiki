@@ -2,7 +2,7 @@
 This mod uses scripting on top of a standard config system to allow for insane levels of customazation  
 While the normal config file is not extensive it should still be looked at, as it contains important features
 
-[Possibly a easier to understand explanation](https://github.com/SFort/MC-SurvivalFlight/issues/9)
+[Possibly a simpler explanation](https://github.com/SFort/MC-SurvivalFlight/issues/9)
 
 
 normal configs: `config/SurvivalFlight/general.conf`  
